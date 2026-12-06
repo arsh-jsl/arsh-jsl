@@ -36,6 +36,8 @@
 | **Arkansas Computer Science Student of Distinction** | State |
 | **CyberPatriot (2024/2025)** | State Finalists / Gold Division Qualifiers |
 | **Congressional App Challenge (2025)** | 2nd Place (State) |
+| **HogHacks Hackathon (2024)** | Top 10 |
+| **National Cyber Scholar (2024)** | National Recognition |
 
 ---
 
