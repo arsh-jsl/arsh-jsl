@@ -1,4 +1,4 @@
-<h1 align="center">Hey! I'm Arsh 👋</h1>
+<h1 align="center">Arsh Jaiswal</h1>
 
 
 <p align="center">
@@ -33,6 +33,8 @@ I'm always open to collaborating on interesting ML, data, or software projects.
 **Recognition**
 
 - Arkansas Computer Science Student of Distinction — State
+- CyberPatriot (2024/2025) - State Finalists / Gold Division Qualifiers
+- Congressional App Challenge (2025) - 2nd Place (State)
 ---
 
 ## Tech & Tools
