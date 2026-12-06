@@ -23,11 +23,6 @@
 |:------|:------|:--------|
 | [A Computational Model of Tumor Interactions with Bone-Resident Cells Predicts Tumor-Type-Specific Responses to Perturbations](https://doi.org/10.64898/2026.02.16.706164) | bioRxiv (preprint) | Co-author |
 
-### 🚀 Projects
-
-| Project | What It Does | Tech |
-|:--------|:-------------|:-----|
-| **Agentic Quant Researcher** | Python pipeline that collects stock prices, SEC filings, and financial news, with FinBERT sentiment and AI-ready document search | Python, Pandas, yfinance, Parquet, FinBERT |
 
 ### 🏆 Recognition
 
