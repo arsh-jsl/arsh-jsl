@@ -12,10 +12,10 @@
 
 | Role | Company | What I Worked On | When |
 |:-----|:--------|:-----------------|:-----|
-| **Product Developer Intern** | TRR Designs | AI image generation (Gemini API) and lighting algorithms for a digital window product | Jan 2026 – Jun 2026 |
-| **Software Developer Intern** | Hemut ([Y Combinator](https://www.ycombinator.com/)) | Backend automation, REST APIs, and Docker/AWS deployment | Nov 2025 – Feb 2026 |
-| **Undergraduate Researcher** | University of Arkansas Biomedical Engineering Lab | ODE simulations of tumor-bone interactions | Apr 2025 – Jan 2026 |
 | **Software Engineer Intern** | [Walmart Global Tech](https://tech.walmart.com/) | Python/Pandas data analysis and budget modeling | Jan 2025 – May 2025 |
+| **Software Developer Intern** | Hemut ([Y Combinator](https://www.ycombinator.com/)) | Backend automation, REST APIs, and Docker/AWS deployment | Nov 2025 – Feb 2026 |
+| **Product Developer Intern** | TRR Designs | AI image generation (Gemini API) and lighting algorithms for a digital window product | Jan 2026 – Jun 2026 |
+| **Undergraduate Researcher** | University of Arkansas Biomedical Engineering Lab | ODE simulations of tumor-bone interactions | Apr 2025 – Jan 2026 |
 
 ### 📄 Publications
 
