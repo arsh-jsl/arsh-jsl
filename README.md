@@ -1,4 +1,7 @@
 <h1 align="center">Hey! I'm Arsh 👋</h1>
+<p align="center">
+  <img src="profile.jpg" width="150" alt="Arsh Jaiswal">
+</p>
 
 <p align="center">
   <a href="https://github.com/arsh-jsl"><img src="https://img.shields.io/badge/arsh--jsl-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
