@@ -8,30 +8,37 @@
 </p>
 
 ---
+### 💼 Experience
 
-**Experience:**
+| Role | Company | What I Worked On | When |
+|:-----|:--------|:-----------------|:-----|
+| **Product Developer Intern** | TRR Designs | AI image generation (Gemini API) and lighting algorithms for a digital window product | Jan 2026 – Jun 2026 |
+| **Software Developer Intern** | Hemut ([Y Combinator](https://www.ycombinator.com/)) | Backend automation, REST APIs, and Docker/AWS deployment | Nov 2025 – Feb 2026 |
+| **Undergraduate Researcher** | University of Arkansas Biomedical Engineering Lab | ODE simulations of tumor-bone interactions | Apr 2025 – Jan 2026 |
+| **Software Engineer Intern** | [Walmart Global Tech](https://tech.walmart.com/) | Python/Pandas data analysis and budget modeling | Jan 2025 – May 2025 |
 
-- Product Developer Intern @ TRR Designs — AI image generation (Gemini API) and lighting algorithms for a digital window product
-- Software Developer Intern @ Hemut ([Y Combinator](https://www.ycombinator.com)) — backend automation, REST APIs, and Docker/AWS deployment
-- Undergraduate Researcher @ University of Arkansas Biomedical Engineering Lab — ODE simulations of tumor-bone interactions
-- Prev. Software Engineer Intern @ [Walmart Global Tech](https://tech.walmart.com) — Python/Pandas data analysis and budget modeling
+### 📄 Publications
 
-**Publications:**
+| Title | Venue | My Role |
+|:------|:------|:--------|
+| [A Computational Model of Tumor Interactions with Bone-Resident Cells Predicts Tumor-Type-Specific Responses to Perturbations](https://doi.org/10.64898/2026.02.16.706164) | bioRxiv (preprint) | Co-author |
 
-- [A Computational Model of Tumor Interactions with Bone-Resident Cells Predicts Tumor-Type-Specific Responses to Perturbations](https://doi.org/10.64898/2026.02.16.706164) · bioRxiv preprint · co-author
+### 🚀 Projects
 
-**Projects:**
+| Project | What It Does | Tech |
+|:--------|:-------------|:-----|
+| **Agentic Quant Researcher** | Python pipeline that collects stock prices, SEC filings, and financial news, with FinBERT sentiment and AI-ready document search | Python, Pandas, yfinance, Parquet, FinBERT |
 
-- Agentic Quant Researcher — Python pipeline that collects stock prices, SEC filings, and financial news, with FinBERT sentiment and AI-ready document search
+### 🏆 Recognition
 
-I'm always open to collaborating on interesting ML, data, or software projects.
+| Award | Level / Result |
+|:------|:---------------|
+| **Arkansas Computer Science Student of Distinction** | State |
+| **CyberPatriot (2024/2025)** | State Finalists / Gold Division Qualifiers |
+| **Congressional App Challenge (2025)** | 2nd Place (State) |
 
-**Recognition**
-
-- Arkansas Computer Science Student of Distinction — State
-- CyberPatriot (2024/2025) - State Finalists / Gold Division Qualifiers
-- Congressional App Challenge (2025) - 2nd Place (State)
 ---
+
 
 ## Tech & Tools
 
