@@ -30,6 +30,9 @@ I'm studying CS at [Purdue University](https://www.purdue.edu) interested in ML,
 
 I'm always open to collaborating on interesting ML, data, or software projects.
 
+**Recognition**
+
+- Arkansas Computer Science Student of Distinction — State
 ---
 
 ## Tech & Tools
