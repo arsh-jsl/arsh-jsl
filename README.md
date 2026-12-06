@@ -9,10 +9,6 @@
 
 ---
 
-## About Me
-
-I'm studying CS at [Purdue University](https://www.purdue.edu) interested in ML, data pipelines, backend software, and computational modeling.
-
 **Experience:**
 
 - Product Developer Intern @ TRR Designs — AI image generation (Gemini API) and lighting algorithms for a digital window product
