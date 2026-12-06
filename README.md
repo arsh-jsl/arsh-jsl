@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Hey! I'm Arsh 👋</h1>
 
-<!--
-**arsh-jsl/arsh-jsl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/arsh-jsl"><img src="https://img.shields.io/badge/arsh--jsl-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/arsh-jaiswal"><img src="https://img.shields.io/badge/arsh--jaiswal-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:arshjaiswal10@gmail.com"><img src="https://img.shields.io/badge/arshjaiswal10%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I'm studying CS at [Purdue University](https://www.purdue.edu) interested in ML, data pipelines, backend software, and computational modeling.
+
+**Experience:**
+
+- Product Developer Intern @ TRR Designs — AI image generation (Gemini API) and lighting algorithms for a digital window product
+- Software Developer Intern @ Hemut ([Y Combinator](https://www.ycombinator.com)) — backend automation, REST APIs, and Docker/AWS deployment
+- Undergraduate Researcher @ University of Arkansas Biomedical Engineering Lab — ODE simulations of tumor-bone interactions
+- Prev. Software Engineer Intern @ [Walmart Global Tech](https://tech.walmart.com) — Python/Pandas data analysis and budget modeling
+
+**Publications:**
+
+- [A Computational Model of Tumor Interactions with Bone-Resident Cells Predicts Tumor-Type-Specific Responses to Perturbations](https://doi.org/10.64898/2026.02.16.706164) · bioRxiv preprint · co-author
+
+**Projects:**
+
+- Agentic Quant Researcher — Python pipeline that collects stock prices, SEC filings, and financial news, with FinBERT sentiment and AI-ready document search
+
+I'm always open to collaborating on interesting ML, data, or software projects.
+
+---
+
+## Tech & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
